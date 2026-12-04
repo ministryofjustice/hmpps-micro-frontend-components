@@ -32,7 +32,7 @@ const expectedFooterViewModel: FooterViewModel = {
     },
     {
       href: `${config.serviceUrls.newDps.url}/terms-and-conditions`,
-      text: 'Terms and conditions',
+      text: 'Acceptable use statement',
     },
     {
       href: `${config.serviceUrls.newDps.url}/privacy-policy`,
