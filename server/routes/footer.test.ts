@@ -124,7 +124,7 @@ describe('GET /footer', () => {
       .expect(res => {
         const $ = cheerio.load(JSON.parse(res.text).html)
         const feedbackLink = $('a[href="http://localhost:3002/terms-and-conditions"]')
-        expect(feedbackLink.text()).toContain('Terms and conditions')
+        expect(feedbackLink.text()).toContain('Acceptable use statement')
       })
   })
 
