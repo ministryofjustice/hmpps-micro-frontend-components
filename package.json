@@ -76,7 +76,7 @@
   "devDependencies": {
     "@jgoz/esbuild-plugin-typecheck": "^5.0.0",
     "@ministryofjustice/eslint-config-hmpps": "1.0.4",
-    "@ministryofjustice/frontend-types": "2.1.0",
+    "@ministryofjustice/frontend-types": "2.1.1",
     "@ministryofjustice/hmpps-precommit-hooks": "3.1.0",
     "@tsconfig/node26": "26.0.2",
     "@types/bunyan": "^1.8.11",
@@ -97,7 +97,7 @@
     "@types/supertest": "^7.2.1",
     "@types/swagger-jsdoc": "^6.0.4",
     "@types/swagger-ui-express": "^4.1.8",
-    "audit-ci": "^7.1.0",
+    "audit-ci": "7.1.1",
     "cookie-session": "^2.1.1",
     "cypress": "16.5.0",
     "cypress-multi-reporters": "^2.1.0",
