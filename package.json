@@ -34,7 +34,7 @@
     "npm": "^12"
   },
   "dependencies": {
-    "@apollo/client": "4.3.10",
+    "@apollo/client": "4.3.11",
     "@contentful/rich-text-html-renderer": "17.3.0",
     "@contentful/rich-text-types": "17.3.0",
     "@ministryofjustice/frontend": "13.0.1",
